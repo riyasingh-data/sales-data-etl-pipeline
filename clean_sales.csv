@@ -1,0 +1,5 @@
+invoice_id,vendor,amount,invoice_date,status
+INV001,Sharma Traders,12400.0,2026-01-11,Paid
+INV002,Apex Metals,8000.0,2026-11-02,Pending
+INV004,Gupta Steels,0.0,2026-05-11,Paid
+INV005,Rohan Logistics,4500.0,2026-07-11,Unpaid
